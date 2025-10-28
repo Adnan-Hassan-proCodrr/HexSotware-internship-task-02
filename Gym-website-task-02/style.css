@@ -1,0 +1,635 @@
+* {
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+}
+:root {
+  --primary-color: rgb(236, 79, 17);
+  --primary-hover: rgb(235, 131, 90);
+  --secondary-color: white;
+  --accent-color: rgb(182, 177, 177);
+  --bg-color: rgb(3, 8, 24);
+}
+p {
+  color: var(--accent-color);
+}
+html,
+body {
+  scroll-behavior: smooth;
+  width: 100%;
+  height: 100vh;
+  font-family: "Gill Sans", "Gill Sans MT", Calibri, "Trebuchet MS", sans-serif;
+}
+body {
+  background-color: var(--bg-color);
+}
+header {
+  height: 60px;
+  color: white;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+.logo {
+  cursor: pointer;
+  color: var(--primary-color);
+}
+.logo h2 {
+  font-size: 2rem;
+  margin-left: 2rem;
+}
+.logo h2 span {
+  color: var(--secondary-color);
+}
+header nav {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  margin-right: 5rem;
+}
+nav a {
+  font-size: 19px;
+  font-weight: 550;
+  text-decoration: none;
+  color: white;
+}
+nav a button {
+  background-color: var(--primary-color);
+  cursor: pointer;
+  color: var(--secondary-color);
+  border: none;
+  font-size: 15px;
+  border-radius: 7px;
+  padding: 12px 18px;
+}
+button:hover {
+  background-color: var(--primary-hover);
+}
+nav a:hover {
+  color: var(--primary-hover);
+}
+
+.menu-toggle {
+  display: none;
+  font-size: 1.8rem;
+  color: var(--secondary-color);
+  cursor: pointer;
+  margin-right: 2rem;
+}
+
+section {
+  width: 100%;
+  /* height: calc(100vh - 60px); */
+}
+.hero-section {
+  display: flex;
+  justify-content: space-between;
+}
+.left-hero {
+  padding: 9rem 0;
+  height: 100%;
+  width: 50%;
+  display: flex;
+  gap: 1rem;
+  flex-direction: column;
+}
+.hero-text {
+  padding: 1rem;
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+.hero-text h2 {
+  font-size: 3rem;
+  color: var(--primary-color);
+}
+.hero-text h1 {
+  font-size: 5rem;
+  color: var(--secondary-color);
+}
+.hero-text p {
+  width: 400px;
+}
+.hero-text button {
+  width: 200px;
+  cursor: pointer;
+  border: none;
+  border-radius: 8px;
+  height: 50px;
+  background-color: var(--primary-color);
+  color: var(--secondary-color);
+  font-weight: 600;
+}
+
+.right-hero {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.right-hero .image {
+  width: 80%;
+  height: 80%;
+}
+
+.right-hero .image img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  filter: drop-shadow(5px 3px 1px rgba(207, 119, 18, 0.993));
+  -webkit-filter: drop-shadow(5px 3px 1px rgba(207, 119, 18, 0.993));
+}
+
+.choose-us-section {
+  display: flex;
+  justify-content: space-between;
+}
+.choose-left {
+  display: flex;
+  align-items: center;
+  flex-direction: column;
+  justify-content: center;
+  width: 50%;
+  height: 100%;
+}
+.choose-image {
+  width: 480px;
+  height: 480px;
+  border-top-left-radius: 10px;
+  border-top-right-radius: 10px;
+  overflow: hidden;
+  transition: all 0.4s ease-in-out;
+  cursor: pointer;
+}
+.choose-image:hover img {
+  scale: 1.05;
+}
+.choose-image img {
+  transition: all 0.4s ease-in-out;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+.choose-banner {
+  width: 480px;
+  display: flex;
+  align-items: center;
+  flex-direction: column;
+  justify-content: center;
+  gap: 1rem;
+  background-color: var(--primary-color);
+  height: 90px;
+}
+.choose-banner h2 {
+  font-size: 2.2rem;
+  color: rgba(0, 0, 0, 0.637);
+}
+.choose-banner p {
+  font-size: 19px;
+}
+.choose-right {
+  width: 50%;
+  height: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.choose-content {
+  text-align: center;
+  width: 700px;
+}
+.choose-content h2 {
+  color: var(--primary-color);
+  font-size: 3rem;
+}
+.choose-content h1 {
+  color: var(--secondary-color);
+  font-size: 4rem;
+}
+.choose-option-container {
+  margin-top: 1rem;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 2rem;
+  justify-content: start;
+}
+.option {
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-direction: column;
+  border: 1px solid rgba(255, 255, 255, 0.116);
+  margin-left: 2rem;
+  width: 270px;
+  border-radius: 20px;
+  height: 150px;
+}
+.option h2 {
+  color: var(--secondary-color);
+}
+
+/* pricing section  */
+
+.program-header {
+  color: white;
+  text-align: center;
+}
+.program-header h2 {
+  color: var(--primary-color);
+  font-size: 2.8rem;
+}
+.program-header h1 {
+  color: var(--secondary-color);
+  font-size: 3.8rem;
+}
+
+.program-cards-container {
+  display: flex;
+  margin-top: 2rem;
+  align-items: center;
+  justify-content: center;
+  gap: 1rem;
+}
+.program-card {
+  cursor: pointer;
+  border: 1px solid rgba(255, 255, 255, 0.082);
+  width: 390px;
+  min-height: 300px;
+  color: white;
+  text-align: center;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-direction: column;
+  gap: 2rem;
+  border-radius: 10px;
+  transition: all 0.3s ease-in-out;
+}
+.program-card h1 {
+  font-size: 3rem;
+  color: var(--primary-color);
+}
+.program-card h2 {
+  font-size: 2rem;
+}
+
+.program-card:hover {
+  background-color: var(--primary-color);
+  color: #000000;
+  transform: translateY(-12px);
+}
+.program-card:hover h1,
+h2,
+p {
+  color: var(--secondary-color);
+}
+
+/* pricing section  */
+
+.pricing-header {
+  color: white;
+  text-align: center;
+}
+.pricing-header h2 {
+  color: var(--primary-color);
+  font-size: 2.8rem;
+}
+.pricing-header h1 {
+  color: var(--secondary-color);
+  font-size: 3.8rem;
+}
+.price-cards-container {
+  display: flex;
+  margin-top: 2rem;
+  align-items: center;
+  justify-content: center;
+  gap: 1rem;
+}
+.price-card {
+  padding: 1rem;
+  width: 400px;
+  border: 1px solid rgba(255, 255, 255, 0.212);
+  border-radius: 10px;
+  display: flex;
+  align-items: center;
+  flex-direction: column;
+  gap: 2rem;
+  color: white;
+  justify-content: center;
+  transition: all 0.3s ease-in-out;
+  cursor: pointer;
+}
+.price-card:hover {
+  transform: translateY(-5px);
+}
+.price-card.active {
+  transform: translateY(-18px);
+  background-color: var(--primary-color);
+}
+.price-card.active button {
+  background-color: var(--secondary-color);
+  color: #000000;
+}
+.price-card.active .card-plan i {
+  color: var(--secondary-color);
+}
+.price-card .card-title {
+  font-size: 2rem;
+}
+.price-card .card-plan {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+.card-plan i {
+  color: var(--primary-color);
+}
+
+.card-btn button {
+  width: 200px;
+  border: none;
+  height: 50px;
+  cursor: pointer;
+  border-radius: 8px;
+  background-color: var(--primary-color);
+  color: var(--secondary-color);
+}
+
+footer {
+  margin-top: 5rem;
+  display: flex;
+  flex-direction: column;
+}
+.footer-top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+.footer-top .right {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+  padding: 1rem;
+}
+.footer-top .right input {
+  padding: 1rem;
+  border: none;
+}
+.footer-top .right button {
+  padding: 1rem;
+  background-color: var(--primary-color);
+  color: var(--secondary-color);
+}
+
+.footer-top .left {
+  position: absolute;
+  right: 1rem;
+  display: flex;
+  gap: 3rem;
+  color: white;
+}
+.footer-top .links {
+  padding: 1rem;
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+.links p:hover {
+  cursor: pointer;
+  color: var(--primary-color);
+}
+footer .footer-bottom {
+  padding: 2rem;
+  display: flex;
+  align-items: center;
+  justify-content: space-evenly;
+}
+.footer-bottom .left p {
+  font-weight: 600;
+}
+.footer-bottom i {
+  font-size: 1.8rem;
+  color: var(--primary-color);
+  cursor: pointer;
+}
+.footer-bottom .right a {
+  text-decoration: none;
+  color: var(--primary-color);
+}
+
+/* responsive styling  */
+
+@media (max-width: 1024px) {
+  header nav {
+    gap: 0.8rem;
+    margin-right: 2rem;
+  }
+
+  .hero-text h1 {
+    font-size: 3.5rem;
+  }
+  .hero-text h2 {
+    font-size: 2.5rem;
+  }
+
+  .choose-content {
+    width: 90%;
+  }
+  .choose-content h1 {
+    font-size: 3rem;
+  }
+  .choose-content h2 {
+    font-size: 2rem;
+  }
+
+  .program-cards-container,
+  .price-cards-container {
+    flex-wrap: wrap;
+    gap: 1.5rem;
+  }
+
+  .program-card,
+  .price-card {
+    width: 45%;
+  }
+}
+
+@media (max-width: 768px) {
+  header {
+    position: relative;
+    padding: 0 1rem;
+  }
+
+  .menu-toggle {
+    display: block;
+  }
+
+  header nav {
+    position: absolute;
+    top: 60px;
+    right: 0;
+    background-color: var(--bg-color);
+    width: 100%;
+    flex-direction: column;
+    align-items: center;
+    gap: 1.5rem;
+    padding: 1.5rem 0;
+    display: none;
+    border-top: 1px solid rgba(255, 255, 255, 0.1);
+    z-index: 1000;
+  }
+
+  header nav.active {
+    display: flex;
+  }
+
+  nav a {
+    font-size: 1.1rem;
+  }
+
+  .hero-section,
+  .choose-us-section,
+  .footer-top {
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+  }
+
+  .left-hero {
+    order: 2;
+    width: 100%;
+    padding: 3rem 1rem;
+  }
+
+  .right-hero {
+    order: 1;
+    width: 100%;
+    padding: 2rem 0;
+  }
+
+  .hero-text h1 {
+    font-size: 2.5rem;
+  }
+
+  .hero-text h2 {
+    font-size: 1.8rem;
+  }
+
+  .hero-text p {
+    width: 100%;
+    max-width: 320px;
+    margin: 0 auto;
+  }
+
+  .choose-left,
+  .choose-right {
+    width: 100%;
+  }
+
+  .choose-image,
+  .choose-banner {
+    width: 90%;
+  }
+
+  .choose-content {
+    width: 90%;
+  }
+
+  .program-cards-container,
+  .price-cards-container {
+    flex-direction: column;
+    align-items: center;
+    gap: 1rem;
+  }
+
+  .program-card,
+  .price-card {
+    width: 90%;
+    max-width: 350px;
+  }
+
+  footer {
+    text-align: center;
+  }
+
+  .footer-top {
+    flex-direction: column;
+    gap: 1rem;
+  }
+
+  .footer-top .left {
+    position: static;
+    justify-content: center;
+  }
+
+  .footer-bottom {
+    flex-direction: column;
+    gap: 1rem;
+  }
+}
+
+@media (max-width: 480px) {
+  .logo h2 {
+    font-size: 1.5rem;
+    margin-left: 1rem;
+  }
+
+  .hero-text h1 {
+    font-size: 2rem;
+  }
+
+  .hero-text h2 {
+    font-size: 1.4rem;
+  }
+
+  .hero-text p {
+    font-size: 0.9rem;
+    max-width: 280px;
+  }
+
+  .hero-text button {
+    width: 160px;
+    height: 45px;
+    font-size: 14px;
+  }
+
+  .choose-banner h2 {
+    font-size: 1.5rem;
+  }
+
+  .choose-banner p {
+    font-size: 1rem;
+  }
+
+  .option {
+    width: 80%;
+    height: 120px;
+  }
+
+  .program-card h1 {
+    font-size: 2.2rem;
+  }
+
+  .price-card {
+    width: 90%;
+  }
+
+  .footer-bottom p {
+    font-size: 0.9rem;
+  }
+}
+
+@media (min-width: 1440px) {
+  .hero-text h1 {
+    font-size: 6rem;
+  }
+
+  .choose-content {
+    max-width: 900px;
+  }
+
+  .program-card,
+  .price-card {
+    width: 400px;
+  }
+}
